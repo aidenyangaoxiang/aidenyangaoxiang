@@ -9,8 +9,7 @@ opportunities starting in Fall 2027.
 
 ## Research
 
-### PAVE · First-author manuscript
-
+### PAVE 
 **Don't Look Twice: Leveraging Visual Experience for Token-Efficient GUI Agents**<br>
 Aoxiang Yang and Sidong Feng · **Under review at ICLR 2027**
 
